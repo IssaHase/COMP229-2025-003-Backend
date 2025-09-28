@@ -1,0 +1,4 @@
+Username:  admin_db_user
+et5l0gVHFezKefZb
+
+mongodb+srv://admin_db_user:et5l0gVHFezKefZb@cluster003.hxwreh7.mongodb.net/
